@@ -1,3 +1,6 @@
+URLS:http://localhost:8222/api/v1/students
+
+
 If we are using "build :" in docker-compose.yml then we need DockerFile for each project. Otherwise docker-compose.yml
 will not work.
 
@@ -31,4 +34,16 @@ docker stop stops each container by ID.
 Clear Docker Cache
 ============================
 docker system prune -a
+
+
+
+=============================================================
+add your repository to Github
+=============================================================
+1. git clone https://github.com/anandmohansinha1/microservice_with_docker.git  [ clone from origin Repo]
+2. $ cd microservice_with_docker/
+3.  git remote add upstream https://github.com/anandmohansinha/microservice_with_docker.git
+4.  git remote -v
+5. git remote set-url --push upstream no_push
+
 

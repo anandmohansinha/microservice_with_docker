@@ -5,11 +5,13 @@ import com.anand.school.domain.School;
 import com.anand.school.dto.FullSchoolResponse;
 import com.anand.school.repository.SchoolRepository;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
 
 @Service
+@Slf4j
 //@RequiredArgsConstructor
 public class SchoolService {
 
@@ -23,6 +25,7 @@ public class SchoolService {
     }
 
     public void saveStudent(School school) {
+        log.info("Saving student with schoolId={}", school.getId());
         repository.save(school);
     }
 
@@ -31,6 +34,7 @@ public class SchoolService {
     }
 
     public FullSchoolResponse findSchoolWithStudents(Integer schoolId) {
+        log.info("*****************Find students with schoolId={}", schoolId);
         // this build is just to avoid nullPointer exception or unhandle exception.
         School obj = new School();
         obj.setName("Not Found");

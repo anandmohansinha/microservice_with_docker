@@ -1,3 +1,7 @@
+API URL:GET:   localhost:8222/api/v1/school/with-students/1
+POST: http://localhost:8222/api/v1/school
+
+
 Problem:
 com.fasterxml.jackson.databind.exc.InvalidDefinitionException:
 No serializer found for class com.anand.school.dto.Student and no properties discovered to create

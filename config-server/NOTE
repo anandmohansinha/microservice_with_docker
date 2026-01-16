@@ -154,4 +154,16 @@ Dockerfile	✅ YES
 Config Server config (discovery.yml)	❌ NO
 Git-backed config repo	❌ NO
 
+FORCE A CLEAN RESTART (MANDATORY)
+docker-compose down -v
+docker system prune -f
+
+# build jars
+cd students && mvn clean package -DskipTests && cd ..
+cd gateway  && mvn clean package -DskipTests && cd ..
+cd discovery && mvn clean package -DskipTests && cd ..
+cd config-server && mvn clean package -DskipTests && cd ..
+
+# start stack
+docker-compose up -d --build
 
