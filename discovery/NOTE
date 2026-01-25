@@ -51,7 +51,7 @@ docker exec -it discovery ping config-service
 
 
 
-
+docker run -d --name booking-portal -p 9292:9292 booking-portal
 
 
 docker run -d --name discovery -p 8761:8761 discovery
