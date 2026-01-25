@@ -20,6 +20,7 @@ application:
     gateway-url: http://gateway:8222/api/v1/students
 management:
   tracing:
+    enabled: true
     sampling:
       probability: 1.0
   zipkin:
@@ -37,4 +38,7 @@ spring:
   jpa:
     hibernate:
       ddl-auto: create
-
+  cloud:
+    openfeign:
+      micrometer:
+        enabled: true

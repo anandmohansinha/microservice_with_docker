@@ -20,6 +20,10 @@ spring:
         locator:
           enabled: true
           lower-case-service-id: true
+    openfeign:
+      micrometer:
+        enabled: true
+
 eureka:
   instance:
     hostname: gateway
